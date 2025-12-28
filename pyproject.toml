@@ -19,9 +19,9 @@ classifiers = [
 dependencies = [
     "PyYAML",
     "schema",
-    "pfbackup",
     "prometheus-client",
-    "httpx"
+    "httpx",
+    "PyCryptodome"
 ]
 
 [project.urls]
