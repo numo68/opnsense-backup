@@ -39,7 +39,7 @@ Configuration file
          backup_password: ...
       output:
          directory: .
-         name: "opnsense-%Y%m%d-%H%M.xml"
+         name: "opnsense-%Y%m%d%H%M.xml"
          keep: 12
 
 All fields except ``key`` and ``secret`` are optional. The user the API key
@@ -59,8 +59,8 @@ are allowed.
 ``keep`` removes all but the most recent ``*.xml`` files from the ``directory``,
 that in this case has to be specified and has to be an absolute path.
 
-``directory`` has to already exist. As the backup is not encrypted
-and contains secrets the permissions should be set accordingly.
+``directory`` has to already exist. The permissions should be set accordingly,
+especially if the backup is not encrypted.
 
 
 Observability
